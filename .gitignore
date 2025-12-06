@@ -1,0 +1,44 @@
+# Binaries for programs and plugins
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test binaries
+*.test
+
+# Output of the go build command
+*.out
+
+# Go workspace files
+go.work
+go.work.sum
+
+# Dependency directories (generally for vendoring)
+vendor/
+
+# IDE/editor settings
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Coverage and profiling files
+*.cover
+*.prof
+coverage.out
+
+# Temporary files created by editors or tools
+*.tmp
+*.bak
+
+# GoLand-specific
+.goland/
